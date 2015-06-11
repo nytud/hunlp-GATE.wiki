@@ -1,3 +1,3 @@
 # Contents
 
-* [[my internal link|internal-ref]]
+* [[Flex notes|flex-notes]]
