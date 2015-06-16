@@ -13,3 +13,13 @@
 * Setting output of flex (yyout, yyset_out):
   * http://stackoverflow.com/questions/16995864/how-to-redirect-yyout-to-char-buffer-in-gnu-flex
   * http://stackoverflow.com/questions/7744508/retrieving-the-results-of-a-reentrant-lexing-without-file-i-o
+  * Use snprintf() inside the lexer/scanner actions:
+    * http://www.cplusplus.com/reference/cstdio/snprintf/
+  * Redirect stdout to a buffer using freopen and setbuf
+    * http://stackoverflow.com/questions/14428406/redirect-output-from-stdout-to-a-string
+    * http://www.cplusplus.com/reference/cstdio/freopen/?kw=freopen
+    * http://www.cplusplus.com/reference/cstdio/setbuf/?kw=setbuf
+  * Use string stream (only GNU C?) + fprintf() in actions:
+    * http://www.delorie.com/gnu/docs/glibc/libc_228.html
+  * Use a pipe(?)
+    * http://stackoverflow.com/questions/955962/how-to-buffer-stdout-in-memory-and-write-it-from-a-dedicated-thread
