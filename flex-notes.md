@@ -21,5 +21,6 @@
     * http://www.cplusplus.com/reference/cstdio/setbuf/?kw=setbuf
   * Use string stream (only GNU C?) + fprintf() in actions:
     * http://www.delorie.com/gnu/docs/glibc/libc_228.html
+    * http://www.gnu.org/software/libc/manual/html_node/String-Streams.html
   * Use a pipe(?)
     * http://stackoverflow.com/questions/955962/how-to-buffer-stdout-in-memory-and-write-it-from-a-dedicated-thread
