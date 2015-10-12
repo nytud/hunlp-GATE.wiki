@@ -11,9 +11,21 @@ Qtoken sentence splitter and tokenizer | Quex, C++ | Faster than Huntoken/Flex; 
 
 Tool | Original Platform | Notes | Integration Detail | Integration Status
 ---- | ----------------- | --------------- | ------------------ | ------
-Magyarlánc sentence Splitter | Java | Uses MorphAdorner  | - | Done: MagyarlancSentenceSplitter, MagyarlancSplitterTokenizer
+Magyarlánc morphological analyzer | Java | ???; uses MSD? | - | TODO
+Magyarlánc PoS tagger | Java | ???; uses MSD? | - | TODO
+Hunmorph morphological analyzer | OCaML, C | uses KR morph. codes | JNI, API ready? | TODO
+Hunpos PoS tagger | C??? | uses KR morph. codes | JNI, API ready? | TODO
+PurePos for Java PoS tagger | Java | uses Humor codes?; includes guesser? | - | TODO
+PurePos for Python3 PoS tagger | Python3 | uses Humor codes?; includes guesser? | Jython? | TODO
+Humor morphological analyzer  | C++ (Linux) | uses Humor morph. codes | JNI with SWIG? | TODO?
+
+
 ## NER taggers, other taggers
 
+Tool | Original Platform | Notes | Integration Detail | Integration Status
+---- | ----------------- | --------------- | ------------------ | ------
+Huntag | Python2 | Uses SVMlib?; models for NER, NP-chunking (Latin-2 charset!) | ? | ?
+Huntag3 | Python3 | Uses ? | Jython? | TODO 
 
 ## Parsers
 
