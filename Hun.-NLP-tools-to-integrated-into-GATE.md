@@ -18,7 +18,7 @@ Hunpos PoS tagger | C??? | uses KR morph. codes | JNI, API ready? | TODO
 PurePos for Java PoS tagger | Java | uses Humor codes?; includes guesser? | - | TODO
 PurePos for Python3 PoS tagger | Python3 | uses Humor codes?; includes guesser? | Jython? | TODO
 Humor morphological analyzer  | C++ (Linux) | uses Humor morph. codes | JNI with SWIG? | TODO?
-Hunstem | Python3 | Select lemma & ana from Hunpos + Hunmorph output | Jyhton?; Reimplement in Java/Scala? | ?
+Hunstem lemma/analysis disambiguator | Python3 | Select lemma & ana from Hunpos + Hunmorph output | Jyhton?; Reimplement in Java/Scala? | ?
 
 ## NER taggers, other taggers
 
