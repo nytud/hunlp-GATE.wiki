@@ -20,7 +20,7 @@ PurePos for Python3 PoS tagger | Python3 | uses Humor codes?; includes guesser? 
 Humor morphological analyzer  | C++ (Linux) | uses Humor morph. codes | JNI with SWIG? | TODO?
 Hunstem lemma/analysis disambiguator | Python3 | Select lemma & ana from Hunpos + Hunmorph output | Jyhton?; Reimplement in Java/Scala? | ?
 
-## NER taggers, other taggers
+## Other taggers
 
 Tool | Original Platform | Notes | Integration Detail | Integration Status
 ---- | ----------------- | --------------- | ------------------ | ------
