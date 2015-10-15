@@ -2,8 +2,8 @@
 
 Tool | Original Platform | Notes | Integration Detail | Integration Status
 ---- | ----------------- | --------------- | ------------------ | ------
-Magyarlánc sentence splitter (HunSplitter) | Java | Uses MorphAdorner  | - | *Done* (MagyarlancSentenceSplitter, MagyarlancSplitterTokenizer)
-Magyarlánc tokenizer (HunSplitter) | Java | Uses MorphAdorner | - | *Done* (MagyarlancTokenizer, MagyarlancSplitterTokenizer)
+Magyarlánc sentence splitter (HunSplitter) | Java | Uses MorphAdorner  | - | **Done** (MagyarlancSentenceSplitter, MagyarlancSplitterTokenizer)
+Magyarlánc tokenizer (HunSplitter) | Java | Uses MorphAdorner | - | **Done** (MagyarlancTokenizer, MagyarlancSplitterTokenizer)
 Huntoken sentence splitter and tokenizer | Flex, C, shell script (Linux) | Latin-2 charset only | JNI via SWIG; will be OS-dependent  | C API in progress; Linux; OS X, Windows???
 Qtoken sentence splitter and tokenizer | Quex, C++ | Faster than Huntoken/Flex; Unicode supported | JNI via SWIG | tool still under development
 
