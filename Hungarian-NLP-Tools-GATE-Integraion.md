@@ -11,7 +11,7 @@ Qtoken sentence splitter and tokenizer | Quex, C++ | Faster than Huntoken/Flex; 
 
 Tool | Original Platform | Notes | Integration Detail | Integration Status
 ---- | ----------------- | --------------- | ------------------ | ------
-Magyarlánc PoS tagger and lemmatizer (SzteMaxentTagger) | Java | Uses Stanford POS tagger, uses all possible tags from morph. analyzer for unknown words; outputs MSD codes (converted from KR codes) | - | TODO
+Magyarlánc PoS tagger and lemmatizer (SzteMaxentTagger) | Java | Uses Stanford POS tagger, uses all possible tags from morph. analyzer for unknown words; outputs MSD codes (converted from KR codes) | - | **Done** (MagyarlancPOSTaggerLemmatizer)
 ?Magyarlánc morphological analyzer | Java | ???; uses KR? | - | TODO
 ?Magyarlánc MSD to KR code converter | Java | - | - | TODO
 Hunmorph morphological analyzer | OCaML, C | uses KR morph. codes | JNI, API ready? | TODO
