@@ -32,4 +32,4 @@ Huntag3 | Python3 | Uses ? | Jython? | TODO
 
 Tool | Original Platform | Notes | Integration Detail | Integration Status
 ---- | ----------------- | --------------- | ------------------ | ------
-Magyarlánc dependency parser | Java | Uses Malt Parser?; uses MSD morph. codes; trained on Szeged Treebank 2.0(?) | - | **Done** (MagyarlancDependencyParser)
+Magyarlánc dependency parser | Java | Uses Bohnet Parser; uses MSD morph. codes; trained on Szeged Treebank 2.0(?) | - | **Done** (MagyarlancDependencyParser)
