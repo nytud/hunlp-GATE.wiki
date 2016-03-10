@@ -26,7 +26,7 @@ Humor morphological analyzer  | C++ (Linux) | uses Humor morph. codes | JNI with
 Tool | Original Platform | Notes | Integration Detail | Integration Status
 ---- | ----------------- | --------------- | ------------------ | ------
 Huntag | Python2 | Uses SVMlib?; models for NER, NP-chunking (Latin-2 charset!) | Jython or command line | ?
-Huntag3 | Python3 | Uses ? | Jython or command line | TODO 
+Huntag3 | Python3 | Uses ? | Jython or command line | **Done** (command-line) w/ NER and NP chunking models
 
 ## Parsers
 
