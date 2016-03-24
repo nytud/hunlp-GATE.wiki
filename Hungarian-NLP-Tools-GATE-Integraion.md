@@ -18,7 +18,7 @@ Hunmorph morphological analyzer | OCaML, C | uses KR morph. codes | JNI, API rea
 Hunpos PoS tagger | OCaML, C | uses KR morph. codes | JNI, API ready? | **Done** (command-line)
 PurePos for Java PoS tagger | Java | uses Humor codes?; includes guesser? | - | TODO
 PurePos for Python3 PoS tagger | Python3 | uses Humor codes?; includes guesser? | Jython? | TODO
-Choosana lemma/analysis disambiguator | Python3 | Selects lemma & ana from Hunpos + Hunmorph output | Jyhton?; Reimplement in Java/Scala? | ?
+Choosana lemma/analysis disambiguator | Python3 | Selects lemma & ana from Hunpos + Hunmorph output | Jyhton?; Reimplement in Java/Scala? | TODO
 
 ## Other taggers
 
